@@ -8,7 +8,3 @@
 | **1.3 Search Engines** | Dorking | Google, Shodan | Find exposed panels and files. |
 | **1.4 Social/Source** | Metadata | GitHub, WHOIS | Identify tech stacks and leaks. |
 
----
-### 📖 Navigation
-* [[Phase 1: Passive Intelligence]]
-* [[Phase 2: Active Recon]]
