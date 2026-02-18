@@ -1,1 +1,9 @@
-Welcome to the BugBounty-Recon-Methodology wiki!
+# Welcome to the BugBounty-Recon-Methodology Wiki!
+
+### 🛡️ Phase 1: Passive Intelligence
+| Step | Focus | Primary Tools | Key Objective |
+| :--- | :--- | :--- | :--- |
+| **1.1 ASN Mapping** | Infrastructure | `asnmap`, `dnsx` | Identify IP ranges. |
+| **1.2 Subdomain Enum** | Discovery | `subfinder`, `chaos` | Find domains. |
+| **1.3 Search Engines** | Dorking | Google, Shodan | Find exposed panels. |
+| **1.4 Social/Source** | Metadata | GitHub, WHOIS | Identify tech stacks. |
