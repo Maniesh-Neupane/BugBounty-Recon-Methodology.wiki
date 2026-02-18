@@ -1,7 +1,5 @@
 # 🎯 Bug Bounty Recon Methodology (v2.0)
 
-This Wiki documents a structured, high-efficiency reconnaissance workflow designed to uncover hidden assets and sensitive entry points that automated scanners often miss.
-
 ### 🗺️ Methodology Overview
 | Phase | Focus | Key Outcome |
 | :--- | :--- | :--- |
@@ -16,4 +14,3 @@ This Wiki documents a structured, high-efficiency reconnaissance workflow design
 * **Analysis:** `nuclei`, `ffuf`, `arjun`
 
 ---
-> **Senior Tip:** Documentation is half the battle. Use a consistent naming convention for your output files (e.g., `subs_passive.txt`, `subs_resolved.txt`) to make grepping easier.
